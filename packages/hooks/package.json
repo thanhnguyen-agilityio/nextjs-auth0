@@ -1,0 +1,37 @@
+{
+  "name": "@packages/hooks",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint . --max-warnings 0",
+    "check-types": "tsc --noEmit",
+    "test": "jest --passWithNoTests"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@tooling/eslint-config": "workspace:*",
+    "@tooling/jest-config": "workspace:*",
+    "@tooling/typescript-config": "workspace:*",
+    "@types/jest": "^29.5.14",
+    "@types/react": "19.2.2",
+    "eslint": "^9.39.1",
+    "jest": "^29.7.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "@tanstack/react-query": "^5.0.0",
+    "effect": "^3.21.0",
+    "react": "^19.2.0"
+  },
+  "dependencies": {
+    "@packages/constants": "workspace:*",
+    "@packages/services": "workspace:*",
+    "@packages/stores": "workspace:*",
+    "@packages/types": "workspace:*",
+    "@packages/utils": "workspace:*"
+  }
+}
